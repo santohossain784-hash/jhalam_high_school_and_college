@@ -1,0 +1,1751 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ঝলম উচ্চ বিদ্যালয় ও কলেজ</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kalpurush", "Noto Sans Bengali", "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fbfcfe;
+    color: #26334a;
+}
+
+.topbar {
+    background: linear-gradient(90deg,#092c54,#0d4a86);
+    color: white;
+    padding: 10px 6%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    letter-spacing: .2px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 6%;
+    background: white;
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 35px;
+}
+
+.logo h2 {
+    color: #0a376b;
+    font-size: 20px;
+}
+
+.logo small {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #26334a;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+    position: relative;
+}
+
+nav ul a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #e6a329;
+    transition: .3s;
+}
+
+nav ul a:hover {
+    color: #e6a329;
+}
+
+nav ul a:hover::after {
+    width: 100%;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+    linear-gradient(90deg,#06264cf7 0%,#06264ccd 48%,#06264c22 100%),
+    url("hero-background.svg") center/cover;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    right: -100px;
+    bottom: -100px;
+    width: 380px;
+    height: 380px;
+    border: 1px solid #ffffff33;
+    border-radius: 50%;
+    box-shadow: 0 0 0 55px #ffffff10, 0 0 0 110px #ffffff08;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+    animation: heroReveal .9s ease-out both;
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome {
+    color: #ffc65d;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(38px,5vw,64px);
+    line-height: 1.5;
+    margin: 20px 0;
+    text-shadow: 0 5px 25px #0003;
+}
+
+.hero h1 span {
+    color: #ffc65d;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 2;
+    max-width: 550px;
+    color: #e1eaf4;
+}
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg,#ffc65d,#df9a20);
+    color: #102b49;
+    padding: 14px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 25px;
+    font-weight: bold;
+    transition: .3s;
+    box-shadow: 0 10px 25px #d99b2933;
+}
+
+.btn:hover {
+    background: #ffc65d;
+    transform: translateY(-3px);
+}
+
+.stats {
+    background: linear-gradient(135deg,#082849,#0d4a86);
+    color: white;
+    padding: 35px 6%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    text-align: center;
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.stats h2 {
+    color: #ffc65d;
+    font-size: 30px;
+}
+
+.stats div {
+    border-right: 1px solid #ffffff18;
+}
+
+.stats div:last-child {
+    border-right: none;
+}
+
+.stats p {
+    margin-top: 8px;
+}
+
+.section {
+    padding: 85px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: #d99b29;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-title h2 {
+    font-size: clamp(28px,3vw,38px);
+    color: #0a376b;
+    margin: 12px 0;
+    position: relative;
+}
+
+.section-title h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 3px;
+    margin: 12px auto 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#e6a329,#ffc65d);
+}
+
+.section-title p {
+    color: #888;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.school-placeholder {
+    height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #eef3f8;
+    border: 8px solid white;
+    box-shadow: 0 20px 45px #092c5422;
+    position: relative;
+}
+
+.school-placeholder::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,transparent 55%,#061a3580);
+}
+
+.school-placeholder img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    color: #0a376b;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 2;
+    margin-bottom: 12px;
+}
+
+.about-text p strong {
+    color: #0a376b;
+}
+
+.institute-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 18px;
+    margin: 18px 0 20px;
+    padding: 18px;
+    background: #f4f7fb;
+    border: 1px solid #e2e9f2;
+    border-radius: 10px;
+}
+
+.institute-details div {
+    min-width: 0;
+}
+
+.institute-details dt {
+    color: #0a376b;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.institute-details dd {
+    color: #555;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.academic, .notice-section {
+    background: #f4f7fb;
+}
+
+.digital-services {
+    background: #eef3f8;
+}
+
+.service-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: -15px auto 30px;
+    flex-wrap: wrap;
+}
+
+.service-tab {
+    border: 1px solid #dce5ef;
+    background: white;
+    color: #0a376b;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.service-tab.active {
+    background: #0a376b;
+    color: white;
+    border-color: #0a376b;
+}
+
+.service-panel {
+    display: none;
+    max-width: 1050px;
+    margin: auto;
+    background: white;
+    border: 1px solid #edf1f5;
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 12px 35px #092c5412;
+}
+
+.service-panel.active {
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #0a376b;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    border: 1px solid #d8e2ed;
+    border-radius: 7px;
+    padding: 11px 12px;
+    background: white;
+    color: #26334a;
+}
+
+.action-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.small-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 16px;
+    background: #e6a329;
+    color: #082849;
+    cursor: pointer;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.small-btn.secondary {
+    background: #0a376b;
+    color: white;
+}
+
+.result-table,
+.schedule-table,
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.result-table th,
+.result-table td,
+.schedule-table th,
+.schedule-table td,
+.attendance-table th,
+.attendance-table td {
+    border: 1px solid #e1e8f0;
+    padding: 10px;
+}
+
+.result-table th,
+.schedule-table th,
+.attendance-table th {
+    background: #0a376b;
+    color: white;
+}
+
+.schedule-wrap,
+.table-wrap {
+    overflow-x: auto;
+}
+
+.schedule-table td {
+    color: #555;
+}
+
+.schedule-table td:first-child {
+    color: #0a376b;
+    font-weight: 700;
+}
+
+.attendance-count {
+    margin-top: 12px;
+    color: #777;
+}
+
+.result-chart-wrap {
+    margin-top: 25px;
+    padding: 18px;
+    border: 1px solid #e1e8f0;
+    border-radius: 10px;
+    background: #fff;
+    overflow-x: auto;
+}
+
+.result-chart {
+    display: block;
+    min-width: 760px;
+    width: 100%;
+    height: auto;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.info-card, .teacher-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 30px #092c5410;
+    transition: .3s;
+    border: 1px solid #edf1f5;
+}
+
+.info-card:hover, .teacher-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px #00000015;
+}
+
+.info-card div {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.info-card h3, .teacher-card h3 {
+    color: #0a376b;
+    margin-bottom: 12px;
+}
+
+.info-card p, .teacher-card p {
+    color: #777;
+    line-height: 1.8;
+}
+
+.teacher-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.teacher-photo {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 8px;
+    border: 5px solid #eef3f8;
+    margin-bottom: 15px;
+}
+
+.teacher-profile {
+    min-height: 92px;
+}
+
+.teacher-profile .teacher-role,
+.teacher-profile .teacher-phone {
+    display: block;
+    color: #777;
+    line-height: 1.7;
+}
+
+.teacher-profile .teacher-role {
+    color: #d99b29;
+    font-weight: 700;
+}
+
+.teacher-phone-controls {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.teacher-phone-input,
+.teacher-subject-input {
+    width: 100%;
+    border: 1px solid #d8e2ed;
+    border-radius: 6px;
+    padding: 9px 10px;
+    color: #26334a;
+    background: white;
+}
+
+.phone-visibility {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    color: #5d6b7a;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.phone-visibility input {
+    accent-color: #0a376b;
+}
+
+.chairman-speech {
+    max-width: 950px;
+    margin: 0 auto 35px;
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 30px;
+    align-items: start;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px #092c5412;
+    border: 1px solid #edf1f5;
+    position: relative;
+}
+
+.chairman-speech::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 25px;
+    bottom: 25px;
+    width: 4px;
+    border-radius: 0 5px 5px 0;
+    background: #e6a329;
+}
+
+.chairman-speech img {
+    width: 190px;
+    height: 220px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px #092c5420;
+}
+
+.chairman-speech h3 {
+    color: #0a376b;
+    margin-bottom: 5px;
+}
+
+.chairman-speech .designation {
+    color: #d99b29;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.chairman-speech p {
+    color: #666;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.notice-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.notice-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px #092c540b;
+    border-left: 4px solid #e6a329;
+}
+
+.notice-date {
+    background: #0a376b;
+    color: white;
+    padding: 12px 18px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.notice-item h3 {
+    color: #0a376b;
+    margin-bottom: 8px;
+}
+
+.notice-item p {
+    color: #888;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.gallery-box {
+    background: linear-gradient(135deg,#0a376b,#3a80bd);
+    height: 200px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    transition: .3s;
+    box-shadow: 0 12px 28px #092c5420;
+}
+
+.gallery-box:hover {
+    transform: scale(1.04);
+}
+
+.gallery-box p {
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.contact-section {
+    background: #f4f7fb;
+    padding: 75px 7%;
+}
+
+.contact-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    max-width: 950px;
+    margin: auto;
+    line-height: 2.5;
+    box-shadow: 0 12px 35px #092c5412;
+    border: 1px solid #edf1f5;
+}
+
+.contact-box h3 {
+    color: #0a376b;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: linear-gradient(135deg,#082849,#0d4a86);
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+    line-height: 2.2;
+}
+
+footer h2 {
+    color: #ffc65d;
+}
+
+footer p {
+    font-size: 13px;
+    color: #c4d2df;
+}
+
+#backTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    background: #e9a52d;
+    color: #082849;
+    border: none;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+    display: none;
+}
+
+@media(max-width:900px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        box-shadow: 0 5px 15px #0002;
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width:600px) {
+    .chairman-speech {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .chairman-speech img {
+        margin: auto;
+    }
+
+    .chairman-speech p {
+        text-align: left;
+    }
+
+    .topbar {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .logo h2 {
+        font-size: 15px;
+    }
+
+    .logo small {
+        font-size: 8px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 7%;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .institute-details {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .service-panel {
+        padding: 20px 15px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-box {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+}
+
+@media(max-width:560px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-tabs {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .service-tab {
+        width: 100%;
+    }
+
+    .action-row .small-btn {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <span>📍 Jhalam, Barura, Cumilla, Bangladesh - 3560</span>
+    <span>📞 যোগাযোগ: 01721278027</span>
+</div>
+
+<header>
+<nav>
+
+    <div class="logo">
+        <div class="logo-icon">🎓</div>
+        <div>
+            <h2>ঝলম উচ্চ বিদ্যালয় ও কলেজ</h2>
+            <small>JHALAM HIGH SCHOOL AND COLLEGE</small>
+        </div>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <ul id="navMenu">
+        <li><a href="#home">হোম</a></li>
+        <li><a href="#about">পরিচিতি</a></li>
+        <li><a href="#academic">একাডেমিক</a></li>
+        <li><a href="#digital-services">ডিজিটাল সেবা</a></li>
+        <li><a href="#teachers">শিক্ষকমণ্ডলী</a></li>
+        <li><a href="#notice">নোটিশ</a></li>
+        <li><a href="#gallery">গ্যালারি</a></li>
+        <li><a href="#contact">যোগাযোগ</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="welcome">WELCOME TO OUR INSTITUTION</span>
+
+        <h1>
+            আলোকিত মানুষ গড়ার
+            <span>প্রত্যয়ে আমরা</span>
+        </h1>
+
+        <p>
+            শিক্ষা, শৃঙ্খলা ও নৈতিকতার সমন্বয়ে
+            একটি সুন্দর ভবিষ্যৎ গড়ার লক্ষ্যে
+            আমাদের পথচলা।
+        </p>
+
+        <a href="#about" class="btn">আমাদের সম্পর্কে জানুন →</a>
+    </div>
+</section>
+
+<section class="stats">
+    <div>
+        <h2>১৯৪৯ ও ২০০১</h2>
+        <p>স্কুল ও কলেজের প্রতিষ্ঠাকাল</p>
+    </div>
+
+    <div>
+        <h2>৫৪</h2>
+        <p>শিক্ষক ও অন্যান্য কর্মকর্তা</p>
+    </div>
+
+    <div>
+        <h2>১৫০০+</h2>
+        <p>শিক্ষার্থী</p>
+    </div>
+
+    <div>
+        <h2>১০০%</h2>
+        <p>শিক্ষার অঙ্গীকার</p>
+    </div>
+</section>
+
+<section class="section" id="about">
+
+    <div class="section-title">
+        <span>ABOUT US</span>
+        <h2>আমাদের প্রতিষ্ঠান</h2>
+        <p>জ্ঞান ও আলোর পথে আমাদের অগ্রযাত্রা</p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="school-placeholder">
+            <img src="school.jpg" alt="ঝলম উচ্চ বিদ্যালয় ও কলেজ">
+        </div>
+
+        <div class="about-text">
+            <h2>স্বাগতম ঝলম উচ্চ বিদ্যালয় ও কলেজে</h2>
+
+            <dl class="institute-details" aria-label="Institution information">
+                <div><dt>Region</dt><dd>Grameen</dd></div>
+                <div><dt>Version</dt><dd>Bangla</dd></div>
+                <div><dt>MPO Number</dt><dd>806061302</dd></div>
+                <div><dt>College Recognition Date</dt><dd>07 January 2001</dd></div>
+                <div><dt>Shift</dt><dd>Day Shift</dd></div>
+                <div><dt>Discipline</dt><dd>Business, Science, Arts</dd></div>
+                <div><dt>EIIN</dt><dd>105193</dd></div>
+                <div><dt>Board</dt><dd>Cumilla Board</dd></div>
+                <div><dt>Institute Type</dt><dd>Higher Secondary</dd></div>
+            </dl>
+
+            <p>
+                প্রতিষ্ঠানটি একটি ঐতিহাসিক প্রতিষ্ঠান, যার স্কুলটি প্রতিষ্ঠিত হয়েছিলো ১৯৪৯ সালে। পরবর্তীতে ২০০১ সালে কলেজ শাখা চালু হয়। প্রতিষ্ঠানটি সু-দীর্ঘ্যকাল থেকে সুনামের সাথে কার্যক্রম চালিয়ে আসছে। অনেক জায়গা থেকে পড়ালেখা করার উদ্দেশ্যে এই প্রতিষ্ঠানে ভর্তি হতে আসতেন অনেক শিক্ষার্থী, আজও এই ধারা অব্যাহত আছে।
+            </p>
+
+            <p>
+                প্রতিষ্ঠানটি এখন বিশ্বমানের দৃষ্টিনন্দন চিত্রে পরিণত হয়েছে, যার মধ্যে রয়েছে প্রাইমারি স্কুল, মাধ্যমিক স্কুল ও কলেজ। রয়েছে বিশাল একটি মাঠ যা প্রায় আন্তর্জাতিক মানের স্টেডিয়ামের সমান, পাশাপাশি রয়েছে প্রাচীন একটি বিশালাকার মসজিদ। পাশেই আছে ঐতিহাসিক মাজার।
+            </p>
+
+            <p>
+                <strong>ABOUT THE INSTITUTE:</strong> The institution is a historic establishment. Its school section was founded in 1949, and the college section was established in 2001. It has been operating with great reputation for a long time. Students have come from many places to enroll here for their education, and this tradition continues today.
+            </p>
+
+            <p>
+                The institution has now developed into an attractive and world-class campus with a primary school, secondary school and college. It also has a vast field almost equivalent to an international standard stadium, along with a historic and magnificent mosque and a historic shrine nearby.
+            </p>
+
+            <a href="#contact" class="btn">যোগাযোগ করুন</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section academic" id="academic">
+
+    <div class="section-title">
+        <span>ACADEMIC</span>
+        <h2>একাডেমিক কার্যক্রম</h2>
+        <p>আমাদের শিক্ষা কার্যক্রম</p>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="info-card">
+            <div class="icon">📚</div>
+            <h3>মাধ্যমিক শাখা</h3>
+            <p>ষষ্ঠ থেকে দশম শ্রেণি পর্যন্ত পাঠদান।</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🎓</div>
+            <h3>উচ্চ মাধ্যমিক শাখা</h3>
+            <p>একাদশ ও দ্বাদশ শ্রেণির পাঠদান।</p>
+        </div>
+
+        <div class="info-card">
+            <div class="icon">🏆</div>
+            <h3>সহশিক্ষা কার্যক্রম</h3>
+            <p>খেলাধুলা, সাংস্কৃতিক অনুষ্ঠান ও প্রতিযোগিতা।</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section digital-services" id="digital-services">
+    <div class="section-title">
+        <span>DIGITAL SERVICES</span>
+        <h2>ডিজিটাল একাডেমিক সেবা</h2>
+        <p>ফলাফল, ক্লাস রুটিন ও উপস্থিতির সহজ ব্যবস্থাপনা</p>
+    </div>
+
+    <div class="service-tabs" role="tablist" aria-label="ডিজিটাল সেবা">
+        <button class="service-tab active" type="button" onclick="openService('result-panel', this)">ফলাফল তৈরি</button>
+        <button class="service-tab" type="button" onclick="openService('schedule-panel', this)">শিক্ষকের ক্লাস রুটিন</button>
+        <button class="service-tab" type="button" onclick="openService('attendance-panel', this)">অনুপস্থিত শিক্ষার্থী</button>
+    </div>
+
+    <div class="service-panel active" id="result-panel">
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="resultClass">শ্রেণি</label>
+                <select id="resultClass" onchange="renderResultSubjects()">
+                    <option>ষষ্ঠ শ্রেণি</option>
+                    <option>সপ্তম শ্রেণি</option>
+                    <option>অষ্টম শ্রেণি</option>
+                    <option>নবম শ্রেণি</option>
+                    <option>দশম শ্রেণি</option>
+                    <option>একাদশ শ্রেণি</option>
+                    <option>দ্বাদশ শ্রেণি</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="resultExam">পরীক্ষার নাম</label>
+                <input id="resultExam" type="text" value="প্রথম সাময়িক পরীক্ষা">
+            </div>
+            <div class="form-group">
+                <label for="studentRoll">রোল নম্বর</label>
+                <input id="studentRoll" type="number" min="1" placeholder="যেমন: ১">
+            </div>
+            <div class="form-group">
+                <label for="studentName">শিক্ষার্থীর নাম</label>
+                <input id="studentName" type="text" placeholder="শিক্ষার্থীর নাম">
+            </div>
+            <div class="form-group">
+                <label for="resultDivision">বিভাগ</label>
+                <select id="resultDivision" onchange="renderResultSubjects()">
+                    <option value="science">বিজ্ঞান বিভাগ</option>
+                    <option value="business">ব্যবসায় শিক্ষা বিভাগ</option>
+                    <option value="humanities">মানবিক বিভাগ</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="studentReligion">শিক্ষার্থীর ধর্ম</label>
+                <select id="studentReligion" onchange="renderResultSubjects()">
+                    <option value="muslim">মুসলিম</option>
+                    <option value="hindu">হিন্দু</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-grid" id="resultSubjects"></div>
+
+        <div class="action-row">
+            <button class="small-btn" type="button" onclick="generateResult()">ফলাফল তৈরি করুন</button>
+            <button class="small-btn secondary" type="button" onclick="printResult()">প্রিন্ট করুন</button>
+        </div>
+
+        <div id="resultOutput"></div>
+    </div>
+
+    <div class="service-panel" id="schedule-panel">
+        <div class="schedule-wrap">
+            <table class="schedule-table">
+                <thead>
+                    <tr>
+                        <th>সময়</th>
+                        <th>শনিবার</th>
+                        <th>রবিবার</th>
+                        <th>সোমবার</th>
+                        <th>মঙ্গলবার</th>
+                        <th>বুধবার</th>
+                        <th>বৃহস্পতিবার</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>১ম পিরিয়ড<br>০৮:০০-০৮:৪০</td>
+                        <td>৯ম-খ: গণিত<br>জনাব রাখাল চন্দ্র</td>
+                        <td>১০ম-ক: বাংলা<br>জনাব ফেরদৌসী বেগম</td>
+                        <td>৮ম-ঘ: বিজ্ঞান<br>জনাব আব্দুস ছালাম</td>
+                        <td>৬ষ্ঠ-ক: ইংরেজি<br>জনাব বিউটি আক্তার</td>
+                        <td>৭ম-খ: সমাজ বিজ্ঞান<br>জনাব হাবিবুর রহমান</td>
+                        <td>৯ম-গ: গণিত<br>জনাব রাখাল চন্দ্র</td>
+                    </tr>
+                    <tr>
+                        <td>২য় পিরিয়ড<br>০৮:৪০-০৯:২০</td>
+                        <td>১০ম-গ: ইংরেজি<br>জনাব বিউটি আক্তার</td>
+                        <td>৮ম-গ: গণিত<br>জনাব ফরহাদ হোসেন</td>
+                        <td>৬ষ্ঠ-খ: বাংলা<br>জনাব তাহেরা আক্তার</td>
+                        <td>৭ম-ক: বিজ্ঞান<br>জনাব আব্দুস ছালাম</td>
+                        <td>৯ম-ক: বাংলা<br>জনাব ফেরদৌসী বেগম</td>
+                        <td>১০ম-ক: রসায়ন<br>জনাব শাহাদাত হোসেন</td>
+                    </tr>
+                    <tr>
+                        <td>বিরতি<br>০৯:২০-০৯:৩৫</td>
+                        <td colspan="6">টিফিন বিরতি</td>
+                    </tr>
+                    <tr>
+                        <td>৩য় পিরিয়ড<br>০৯:৩৫-১০:১৫</td>
+                        <td>৮ম-ক: ইংরেজি<br>জনাব বিউটি আক্তার</td>
+                        <td>৯ম-খ: পদার্থবিজ্ঞান<br>জনাব শাহাদাত হোসেন</td>
+                        <td>১০ম-খ: গণিত<br>জনাব ফরহাদ হোসেন</td>
+                        <td>৬ষ্ঠ-গ: ধর্ম<br>জনাব হাবিবুর রহমান</td>
+                        <td>৮ম-খ: ইতিহাস<br>জনাব আশরাফুল আলম</td>
+                        <td>৭ম-গ: বিজ্ঞান<br>জনাব আব্দুস ছালাম</td>
+                    </tr>
+                    <tr>
+                        <td>৪র্থ পিরিয়ড<br>১০:১৫-১০:৫৫</td>
+                        <td>৬ষ্ঠ-ক: গণিত<br>জনাব ফরহাদ হোসেন</td>
+                        <td>৭ম-খ: ইংরেজি<br>জনাব বিউটি আক্তার</td>
+                        <td>৯ম-গ: বাংলা<br>জনাব ফেরদৌসী বেগম</td>
+                        <td>১০ম-ক: জীববিজ্ঞান<br>জনাব তাহেরা আক্তার</td>
+                        <td>৬ষ্ঠ-গ: বিজ্ঞান<br>জনাব আব্দুস ছালাম</td>
+                        <td>৮ম-ক: গণিত<br>জনাব ফরহাদ হোসেন</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="service-panel" id="attendance-panel">
+        <div class="form-grid">
+            <div class="form-group">
+                <label for="attendanceClass">শ্রেণি</label>
+                <select id="attendanceClass">
+                    <option>৬ষ্ঠ-ক</option>
+                    <option>৭ম-খ</option>
+                    <option>৮ম-ক</option>
+                    <option>৯ম-খ</option>
+                    <option>১০ম-ক</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="attendanceDate">তারিখ</label>
+                <input id="attendanceDate" type="date">
+            </div>
+        </div>
+
+        <div class="table-wrap">
+            <table class="attendance-table">
+                <thead>
+                    <tr>
+                        <th>রোল</th>
+                        <th>শিক্ষার্থীর নাম</th>
+                        <th>অভিভাবকের মোবাইল</th>
+                        <th>অনুপস্থিত</th>
+                        <th>SMS</th>
+                    </tr>
+                </thead>
+                <tbody id="attendanceBody">
+                    <tr data-name="আরিফ হোসেন" data-phone="+8801711000001">
+                        <td>১</td><td>আরিফ হোসেন</td><td>01711000001</td>
+                        <td><input class="absence-check" type="checkbox"></td>
+                        <td><button class="small-btn" type="button" onclick="sendAbsentSms(this)">মেসেজ পাঠান</button></td>
+                    </tr>
+                    <tr data-name="সাদিয়া ইসলাম" data-phone="+8801711000002">
+                        <td>২</td><td>সাদিয়া ইসলাম</td><td>01711000002</td>
+                        <td><input class="absence-check" type="checkbox"></td>
+                        <td><button class="small-btn" type="button" onclick="sendAbsentSms(this)">মেসেজ পাঠান</button></td>
+                    </tr>
+                    <tr data-name="তানভীর আহমেদ" data-phone="+8801711000003">
+                        <td>৩</td><td>তানভীর আহমেদ</td><td>01711000003</td>
+                        <td><input class="absence-check" type="checkbox"></td>
+                        <td><button class="small-btn" type="button" onclick="sendAbsentSms(this)">মেসেজ পাঠান</button></td>
+                    </tr>
+                    <tr data-name="নুসরাত জাহান" data-phone="+8801711000004">
+                        <td>৪</td><td>নুসরাত জাহান</td><td>01711000004</td>
+                        <td><input class="absence-check" type="checkbox"></td>
+                        <td><button class="small-btn" type="button" onclick="sendAbsentSms(this)">মেসেজ পাঠান</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="attendance-count" id="attendanceCount">অনুপস্থিত: ০ জন</p>
+        <div class="action-row">
+            <button class="small-btn secondary" type="button" onclick="sendSelectedAbsentSms()">নির্বাচিতদের SMS পাঠান</button>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="teachers">
+
+    <div class="section-title">
+        <span>OUR TEACHERS</span>
+        <h2>শিক্ষকমণ্ডলী</h2>
+        <p>আমাদের সম্মানিত শিক্ষক-শিক্ষিকাবৃন্দ</p>
+    </div>
+
+    <div class="chairman-speech">
+        <img src="chairman.png" alt="Moazzem Hossain Shikder Kollol">
+        <div>
+            <h3>Moazzem Hossain Shikder Kollol</h3>
+            <p class="designation">Chairman</p>
+            <p>
+                “Education is not preparation for life, rather it is living.” Education is not only a way to prepare for life; it is also a way of living. Education should be seen as a lifelong process, and experience should be considered a natural strategy for learning. Modern educational philosophy lays special emphasis on the personality development of students. The main aim of education should be to inspire students toward independence and make them confident in their self-reliance.
+            </p>
+            <p>
+                The aim and objective of this school are to develop the physical and mental qualities of students through the proper implementation of a well-planned curriculum and co-curricular programmes, so that they can develop into good citizens and lead the country and nation in the future. The most important aspects of the institution in achieving these goals are experienced, trained and dedicated faculty, modern Physics, Chemistry and Biology laboratories, practical classes and state-of-the-art smart classrooms. This institution also has a modern, book-rich library with many books besides textbooks. The institution is a residential institution that is completely apolitical and flexible in nature.
+            </p>
+        </div>
+    </div>
+
+    <div class="chairman-speech">
+        <img src="principal.jpg" alt="MOHAMMAD EMDADUL HAQUE">
+        <div>
+            <h3>MOHAMMAD EMDADUL HAQUE</h3>
+            <p class="designation">Principal</p>
+            <p>
+                Education is not merely preparation for the future; it is a meaningful part of life itself. At Jhalam High School and College, we encourage every learner to think independently, grow with confidence and embrace knowledge throughout life. We believe that true education develops character as well as intellect, helping students discover their abilities and become responsible, compassionate and capable citizens.
+            </p>
+            <p>
+                Our well-planned academic programme, practical laboratory facilities, smart classrooms and rich library are designed to inspire curiosity and excellence. Alongside classroom learning, sports and co-curricular activities strengthen students’ physical, social and creative talents. Guided by our experienced and devoted teachers, we aim to cultivate discipline, moral values and a spirit of service so that our students can confidently contribute to society and lead the nation in the years ahead.
+            </p>
+        </div>
+    </div>
+
+    <div class="card-grid">
+
+        <div class="teacher-card" data-teacher-id="chairman">
+            <img class="teacher-photo" src="chairman.png" alt="প্রতিষ্ঠান চেয়ারম্যান">
+            <h3>Moazzem Hossain Shikder Kollol</h3>
+            <div class="teacher-profile">
+                <span class="teacher-role">চেয়ারম্যান</span>
+                <span class="teacher-phone">মোবাইল প্রকাশিত নয়</span>
+            </div>
+        </div>
+
+        <div class="teacher-card" data-teacher-id="principal">
+            <img class="teacher-photo" src="principal.jpg" alt="MOHAMMAD EMDADUL HAQUE">
+            <h3>Mohammad Emdadul Haque</h3>
+            <div class="teacher-profile">
+                <span class="teacher-role">প্রধান শিক্ষক • প্রতিষ্ঠান প্রধান</span>
+                <span class="teacher-phone">📞 01721278027</span>
+            </div>
+        </div>
+
+        <div class="teacher-card" data-teacher-id="assistant-head">
+            <img class="teacher-photo" src="assistant-head-teacher.jpg" alt="Forkan Hossain Mozumder">
+            <h3>Forkan Hossain Mozumder</h3>
+            <div class="teacher-profile">
+                <span class="teacher-role">সহকারী প্রধান শিক্ষক • প্রশাসন</span>
+                <span class="teacher-phone">মোবাইল প্রকাশিত নয়</span>
+            </div>
+        </div>
+
+        <div class="teacher-card" data-teacher-id="rakhal"><div class="teacher-icon">👨‍🏫</div><h3>রাখাল স্যার</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • বাংলা</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="ferdousi"><div class="teacher-icon">👩‍🏫</div><h3>ফেরদৌসি বেগম</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • সামাজিক বিজ্ঞান</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="abdus-salam"><div class="teacher-icon">👨‍🏫</div><h3>মোঃ আব্দুস ছালাম</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • গণিত</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="ashraful"><div class="teacher-icon">👨‍🏫</div><h3>আশরাফুল আলম</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • ব্যবসায় শিক্ষা</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="habibur"><div class="teacher-icon">👨‍🏫</div><h3>হাবিবুর রহমান</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • ধর্ম ও নৈতিক শিক্ষা</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="ranjit"><div class="teacher-icon">👨‍🏫</div><h3>রনজিত স্যার</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • হিন্দু ধর্ম</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="beauty"><div class="teacher-icon">👩‍🏫</div><h3>বিউটি আক্তার</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • বিজ্ঞান</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="farhad"><div class="teacher-icon">👨‍🏫</div><h3>ফরহাদ উদ্দিন ভুইয়া</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • ইংরেজি</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="shahadat"><div class="teacher-icon">👨‍🏫</div><h3>শাহাদাত হোসেন</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • জীব বিজ্ঞান</span><span class="teacher-phone"></span></div></div>
+        <div class="teacher-card" data-teacher-id="tahera"><div class="teacher-icon">👩‍🏫</div><h3>তাহেরা আক্তার হিরা</h3><div class="teacher-profile"><span class="teacher-role">সহকারী শিক্ষক • চারু ও কারু কলা</span><span class="teacher-phone"></span></div></div>
+
+    </div>
+</section>
+
+<section class="section notice-section" id="notice">
+
+    <div class="section-title">
+        <span>NOTICE BOARD</span>
+        <h2>নোটিশ বোর্ড</h2>
+        <p>প্রতিষ্ঠানের সর্বশেষ বিজ্ঞপ্তি</p>
+    </div>
+
+    <div class="notice-list">
+
+        <div class="notice-item">
+            <div class="notice-date">১৪<br>ডিসেম্বর</div>
+            <div>
+                <h3>নতুন নোটিশ</h3>
+                <p>এখানে প্রতিষ্ঠানের নোটিশ প্রকাশ করা হবে।</p>
+            </div>
+        </div>
+
+        <div class="notice-item">
+            <div class="notice-date">১০<br>ডিসেম্বর</div>
+            <div>
+                <h3>পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি</h3>
+                <p>পরীক্ষার সময়সূচি এখানে প্রকাশ করা হবে।</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="gallery">
+
+    <div class="section-title">
+        <span>PHOTO GALLERY</span>
+        <h2>আমাদের গ্যালারি</h2>
+        <p>প্রতিষ্ঠানের বিভিন্ন কার্যক্রম</p>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-box">🏫<p>বিদ্যালয় ভবন</p></div>
+        <div class="gallery-box">🎉<p>অনুষ্ঠান</p></div>
+        <div class="gallery-box">🏆<p>পুরস্কার বিতরণী</p></div>
+        <div class="gallery-box">⚽<p>খেলাধুলা</p></div>
+    </div>
+
+</section>
+
+<section class="contact-section" id="contact">
+
+    <div class="section-title">
+        <span>CONTACT US</span>
+        <h2>যোগাযোগ করুন</h2>
+    </div>
+
+    <div class="contact-box">
+
+        <div>
+            <h3>🏫 ঝলম উচ্চ বিদ্যালয় ও কলেজ</h3>
+            <p>📍 Jhalam, Barura, Cumilla, Bangladesh</p>
+            <p>📮 Postal Code: 3560</p>
+            <p>📞 প্রধান: 01721278027</p>
+            <p>✉️ jhalamcollege@gmail.com</p>
+        </div>
+
+        <div>
+            <h3>আমাদের সম্পর্কে জানতে</h3>
+            <p>প্রতিষ্ঠানের অফিসে যোগাযোগ করুন।</p>
+            <a href="mailto:jhalamcollege@gmail.com" class="btn">ইমেইল করুন</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>ঝলম উচ্চ বিদ্যালয় ও কলেজ</h2>
+    <p>শিক্ষাই জাতির মেরুদণ্ড</p>
+    <p>© 2026 Jhalam High School and College. All Rights Reserved.</p>
+    <p>Designed with ❤️</p>
+</footer>
+
+<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("show");
+}
+
+document.querySelectorAll("#navMenu a").forEach(link => {
+    link.addEventListener("click", function() {
+        document.getElementById("navMenu").classList.remove("show");
+    });
+});
+
+const backTop = document.getElementById("backTop");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        backTop.style.display = "block";
+    } else {
+        backTop.style.display = "none";
+    }
+});
+
+function openService(panelId, button) {
+    document.querySelectorAll(".service-panel").forEach(panel => panel.classList.remove("active"));
+    document.querySelectorAll(".service-tab").forEach(tab => tab.classList.remove("active"));
+    document.getElementById(panelId).classList.add("active");
+    button.classList.add("active");
+}
+
+function gradeForMark(mark) {
+    if (mark >= 80) return { grade: "A+", point: 5.00 };
+    if (mark >= 70) return { grade: "A", point: 4.00 };
+    if (mark >= 60) return { grade: "A-", point: 3.50 };
+    if (mark >= 50) return { grade: "B", point: 3.00 };
+    if (mark >= 40) return { grade: "C", point: 2.00 };
+    if (mark >= 33) return { grade: "D", point: 1.00 };
+    return { grade: "F", point: 0.00 };
+}
+
+const juniorSecondarySubjects = [
+    "বাংলা ১ম পত্র", "বাংলা ২য় পত্র", "ইংরেজি ১ম পত্র", "ইংরেজি ২য় পত্র",
+    "গণিত", "ইসলাম ও নৈতিক শিক্ষা", "হিন্দু ধর্ম ও নৈতিক শিক্ষা", "বিজ্ঞান",
+    "তথ্য ও যোগাযোগ প্রযুক্তি", "বাংলাদেশ ও বিশ্ব পরিচয়", "কৃষি শিক্ষা"
+];
+
+const resultSubjectsByDivision = {
+    science: [
+        "বাংলা ১ম পত্র", "বাংলা ২য় পত্র", "ইংরেজি ১ম পত্র", "ইংরেজি ২য় পত্র",
+        "গণিত", "ইসলাম ও নৈতিক শিক্ষা", "হিন্দু ধর্ম ও নৈতিক শিক্ষা",
+        "তথ্য ও যোগাযোগ প্রযুক্তি", "পদার্থ বিজ্ঞান", "রসায়ন বিজ্ঞান", "জীব বিজ্ঞান",
+        "বাংলাদেশ ও বিশ্ব পরিচয়", "উচ্চতর গণিত"
+    ],
+    business: [
+        "বাংলা ১ম পত্র", "বাংলা ২য় পত্র", "ইংরেজি ১ম পত্র", "ইংরেজি ২য় পত্র",
+        "গণিত", "ইসলাম ও নৈতিক শিক্ষা", "হিন্দু ধর্ম ও নৈতিক শিক্ষা", "বিজ্ঞান",
+        "তথ্য ও যোগাযোগ প্রযুক্তি", "হিসাব বিজ্ঞান", "ব্যবসায় উদ্যোগ",
+        "ফিন্যান্স ও ব্যাংকিং", "কৃষি শিক্ষা"
+    ],
+    humanities: [
+        "বাংলা ১ম পত্র", "বাংলা ২য় পত্র", "ইংরেজি ১ম পত্র", "ইংরেজি ২য় পত্র",
+        "গণিত", "ইসলাম ও নৈতিক শিক্ষা", "হিন্দু ধর্ম ও নৈতিক শিক্ষা", "বিজ্ঞান",
+        "তথ্য ও যোগাযোগ প্রযুক্তি", "ইতিহাস", "ভূগোল", "পৌরনীতি", "কৃষি শিক্ষা"
+    ]
+};
+
+function subjectId(subject) {
+    return subject.normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+}
+
+function escapeHtml(value) {
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+}
+
+function shortChartLabel(label) {
+    const compact = label.replace("পত্র", "").replace("বিজ্ঞান", "বিজ্ঞান").trim();
+    return compact.length > 10 ? compact.slice(0, 9) + "…" : compact;
+}
+
+function createResultChart(subjects) {
+    const width = 1000;
+    const height = 470;
+    const left = 55;
+    const right = 20;
+    const top = 35;
+    const bottom = 125;
+    const chartHeight = height - top - bottom;
+    const chartWidth = width - left - right;
+    const slot = chartWidth / subjects.length;
+    const barWidth = Math.max(18, Math.min(48, slot * 0.58));
+    const average = subjects.reduce((sum, subject) => sum + subject[1], 0) / subjects.length;
+
+    let grid = "";
+    [0, 20, 40, 60, 80, 100].forEach(mark => {
+        const y = top + chartHeight - (mark / 100) * chartHeight;
+        grid += `<line x1="${left}" y1="${y}" x2="${width - right}" y2="${y}" stroke="#dfe6ee" stroke-width="1"/>`;
+        grid += `<text x="${left - 10}" y="${y + 4}" text-anchor="end" font-size="12" fill="#69788a">${mark}</text>`;
+    });
+
+    let bars = "";
+    subjects.forEach((subject, index) => {
+        const mark = subject[1];
+        const barHeight = (mark / 100) * chartHeight;
+        const x = left + slot * index + (slot - barWidth) / 2;
+        const y = top + chartHeight - barHeight;
+        const fill = mark < 33 ? "#c94b4b" : mark >= 80 ? "#1f6f43" : mark >= 60 ? "#2d72ad" : "#d99b29";
+        const label = shortChartLabel(subject[0]);
+        bars += `
+            <rect x="${x}" y="${y}" rx="4" width="${barWidth}" height="${barHeight}" fill="${fill}"/>
+            <text x="${x + barWidth / 2}" y="${Math.max(top + 12, y - 7)}" text-anchor="middle" font-size="12" font-weight="700" fill="#26334a">${mark}</text>
+            <text x="${x + barWidth / 2}" y="${top + chartHeight + 18}" text-anchor="end"
+                  transform="rotate(-38 ${x + barWidth / 2} ${top + chartHeight + 18})"
+                  font-size="11" fill="#555">${escapeHtml(label)}</text>
+        `;
+    });
+
+    const averageY = top + chartHeight - (average / 100) * chartHeight;
+    const chartSvg = `
+        <svg class="result-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="বিষয়ভিত্তিক প্রাপ্ত নম্বরের লেখচিত্র">
+            <text x="${left}" y="18" font-size="15" font-weight="700" fill="#0a376b">প্রাপ্ত নম্বর: বিষয়ভিত্তিক লেখচিত্র</text>
+            ${grid}
+            <line x1="${left}" y1="${averageY}" x2="${width - right}" y2="${averageY}"
+                  stroke="#b12828" stroke-width="2" stroke-dasharray="8 6"/>
+            <rect x="${width - 205}" y="${averageY - 28}" width="185" height="24" rx="4" fill="#fff1f1"/>
+            <text x="${width - 112}" y="${averageY - 12}" text-anchor="middle" font-size="12" fill="#b12828">
+                গড় নম্বর: ${average.toFixed(2)}
+            </text>
+            ${bars}
+        </svg>`;
+
+    return `<div class="result-chart-wrap">${chartSvg}</div>`;
+}
+
+function renderResultSubjects() {
+    const selectedClass = document.getElementById("resultClass").value;
+    const isJuniorSecondary = ["ষষ্ঠ শ্রেণি", "সপ্তম শ্রেণি", "অষ্টম শ্রেণি"].includes(selectedClass);
+    const division = document.getElementById("resultDivision").value;
+    const religion = document.getElementById("studentReligion").value;
+    document.getElementById("resultDivision").disabled = isJuniorSecondary;
+    const subjectSource = isJuniorSecondary
+        ? juniorSecondarySubjects
+        : resultSubjectsByDivision[division];
+    const subjects = subjectSource.filter(subject => {
+        if (religion === "muslim") return subject !== "হিন্দু ধর্ম ও নৈতিক শিক্ষা";
+        if (religion === "hindu") return subject !== "ইসলাম ও নৈতিক শিক্ষা";
+        return true;
+    });
+    document.getElementById("resultSubjects").innerHTML = subjects.map(subject => `
+        <div class="form-group">
+            <label for="subject-${subjectId(subject)}">${subject} (১০০)</label>
+            <input id="subject-${subjectId(subject)}" class="subject-mark" data-subject="${subject}"
+                   type="number" min="0" max="100" value="80">
+        </div>
+    `).join("");
+}
+
+function generateResult() {
+    const name = document.getElementById("studentName").value.trim();
+    const roll = document.getElementById("studentRoll").value;
+
+    if (!name || !roll) {
+        document.getElementById("resultOutput").innerHTML =
+            '<p class="attendance-count">শিক্ষার্থীর নাম ও রোল নম্বর দিন।</p>';
+        return;
+    }
+
+    const subjects = [...document.querySelectorAll("#resultSubjects .subject-mark")].map(input => [
+        input.dataset.subject,
+        Number(input.value)
+    ]);
+
+    const invalid = subjects.find(subject => Number.isNaN(subject[1]) || subject[1] < 0 || subject[1] > 100);
+    if (invalid) {
+        document.getElementById("resultOutput").innerHTML =
+            '<p class="attendance-count">প্রতিটি নম্বর ০ থেকে ১০০-এর মধ্যে দিন।</p>';
+        return;
+    }
+
+    let total = 0;
+    let failed = false;
+    let rows = "";
+    let points = [];
+
+    subjects.forEach(subject => {
+        const result = gradeForMark(subject[1]);
+        total += subject[1];
+        points.push(result.point);
+        if (subject[1] < 33) failed = true;
+        rows += `<tr><td>${subject[0]}</td><td>${subject[1]}</td><td>${result.grade}</td><td>${result.point.toFixed(2)}</td></tr>`;
+    });
+
+    const gpa = failed ? 0 : points.reduce((sum, point) => sum + point, 0) / points.length;
+
+    document.getElementById("resultOutput").innerHTML = `
+        <div id="printableResult">
+            <h3 style="text-align:center;color:#0a376b;margin-top:25px;">ঝলম উচ্চ বিদ্যালয় ও কলেজ</h3>
+            <p style="text-align:center;margin:6px 0 15px;"><strong>${document.getElementById("resultExam").value}</strong></p>
+            <p><strong>শ্রেণি:</strong> ${escapeHtml(document.getElementById("resultClass").value)} &nbsp;&nbsp;
+               ${["ষষ্ঠ শ্রেণি", "সপ্তম শ্রেণি", "অষ্টম শ্রেণি"].includes(document.getElementById("resultClass").value)
+                   ? ""
+                   : `<strong>বিভাগ:</strong> ${escapeHtml(document.getElementById("resultDivision").selectedOptions[0].text)} &nbsp;&nbsp;`}
+               <strong>ধর্ম:</strong> ${escapeHtml(document.getElementById("studentReligion").selectedOptions[0].text)} &nbsp;&nbsp;
+               <strong>রোল:</strong> ${escapeHtml(roll)} &nbsp;&nbsp;
+               <strong>নাম:</strong> ${escapeHtml(name)}</p>
+            <table class="result-table">
+                <thead><tr><th>বিষয়</th><th>প্রাপ্ত নম্বর</th><th>গ্রেড</th><th>পয়েন্ট</th></tr></thead>
+                <tbody>${rows}</tbody>
+                <tfoot>
+                    <tr><td><strong>মোট / GPA</strong></td><td><strong>${total}</strong></td>
+                        <td><strong>${failed ? "F" : (gpa >= 5 ? "A+" : "প্রাপ্ত")}</strong></td>
+                        <td><strong>${gpa.toFixed(2)}</strong></td></tr>
+                </tfoot>
+            </table>
+            ${createResultChart(subjects)}
+        </div>`;
+}
+
+function printResult() {
+    const printable = document.getElementById("printableResult");
+    if (!printable) {
+        alert("প্রিন্টের আগে ফলাফল তৈরি করুন।");
+        return;
+    }
+    const printWindow = window.open("", "_blank", "width=900,height=700");
+    printWindow.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>ফলাফল</title>
+        <style>body{font-family:'Kalpurush','Noto Sans Bengali','Segoe UI',sans-serif;padding:30px} table{font-family:'Kalpurush','Noto Sans Bengali','Segoe UI',sans-serif;width:100%;border-collapse:collapse;text-align:center} th,td{border:1px solid #999;padding:10px} th{background:#eee}.result-chart-wrap{margin-top:25px;padding:10px;border:1px solid #ddd}.result-chart{display:block;width:100%;height:auto}</style>
+        </head><body>${printable.outerHTML}</body></html>`);
+    printWindow.document.close();
+    printWindow.focus();
+    printWindow.print();
+}
+
+function absentMessage(row) {
+    const name = row.dataset.name;
+    const attendanceClass = document.getElementById("attendanceClass").value;
+    const date = document.getElementById("attendanceDate").value || new Date().toISOString().slice(0, 10);
+    return `${attendanceClass} শ্রেণির শিক্ষার্থী ${name} (${date} তারিখে) বিদ্যালয়ে অনুপস্থিত ছিল। জরুরি প্রয়োজনে বিদ্যালয়ের অফিসে যোগাযোগ করুন।`;
+}
+
+function sendAbsentSms(button) {
+    const row = button.closest("tr");
+    const phone = row.dataset.phone.replace("+", "");
+    const body = encodeURIComponent(absentMessage(row));
+    window.location.href = `sms:+${phone}?body=${body}`;
+}
+
+function sendSelectedAbsentSms() {
+    const selected = [...document.querySelectorAll(".absence-check:checked")];
+    document.getElementById("attendanceCount").textContent =
+        `অনুপস্থিত: ${selected.length} জন`;
+
+    if (!selected.length) {
+        alert("অনুপস্থিত শিক্ষার্থী নির্বাচন করুন।");
+        return;
+    }
+
+    selected.forEach((checkbox, index) => {
+        const row = checkbox.closest("tr");
+        const phone = row.dataset.phone.replace("+", "");
+        const body = encodeURIComponent(absentMessage(row));
+        setTimeout(() => window.open(`sms:+${phone}?body=${body}`, "_blank"), index * 350);
+    });
+}
+
+document.querySelectorAll(".absence-check").forEach(checkbox => {
+    checkbox.addEventListener("change", () => {
+        const count = document.querySelectorAll(".absence-check:checked").length;
+        document.getElementById("attendanceCount").textContent =
+            `অনুপস্থিত: ${count} জন`;
+    });
+});
+
+document.getElementById("attendanceDate").value =
+    new Date().toISOString().slice(0, 10);
+
+renderResultSubjects();
+
+document.querySelectorAll(".teacher-card[data-teacher-id]").forEach(card => {
+    const teacherId = card.dataset.teacherId;
+    const roleElement = card.querySelector(".teacher-role");
+    const phoneElement = card.querySelector(".teacher-phone");
+
+    if (!roleElement || !phoneElement) return;
+
+    const stored = JSON.parse(localStorage.getItem(`teacher-profile-${teacherId}`) || "null");
+    const roleParts = roleElement.textContent.split("•").map(part => part.trim());
+    const defaultDesignation = roleParts[0] || "";
+    const defaultSubject = roleParts[1] || "";
+    const defaultPhone = teacherId === "principal" ? "01721278027" : "";
+    const profile = {
+        designation: defaultDesignation,
+        subject: stored && stored.subjectVersion === 2 ? stored.subject : defaultSubject,
+        phone: stored ? stored.phone : defaultPhone,
+        hidden: stored ? stored.hidden : !defaultPhone
+    };
+
+    const controls = document.createElement("div");
+    controls.className = "teacher-phone-controls";
+    controls.innerHTML = `
+        <input class="teacher-subject-input" type="text" aria-label="পদবি ও বিষয়"
+               value="${escapeHtml(profile.subject)}" placeholder="পদবি/বিষয়">
+        <input class="teacher-phone-input" type="tel" aria-label="শিক্ষকের মোবাইল নম্বর"
+               value="${escapeHtml(profile.phone)}" placeholder="মোবাইল নম্বর">
+        <label class="phone-visibility">
+            <input class="phone-hide-check" type="checkbox" ${profile.hidden ? "checked" : ""}>
+            মোবাইল নম্বর হাইড
+        </label>`;
+    card.appendChild(controls);
+
+    const subjectInput = controls.querySelector(".teacher-subject-input");
+    const phoneInput = controls.querySelector(".teacher-phone-input");
+    const hideCheck = controls.querySelector(".phone-hide-check");
+
+    function updateTeacherProfile() {
+        const subject = subjectInput.value.trim();
+        const phone = phoneInput.value.trim();
+        roleElement.textContent = subject
+            ? `${profile.designation} • ${subject}`
+            : profile.designation;
+
+        if (hideCheck.checked || !phone) {
+            phoneElement.textContent = "মোবাইল প্রকাশিত নয়";
+        } else {
+            phoneElement.textContent = `📞 ${phone}`;
+        }
+
+        localStorage.setItem(`teacher-profile-${teacherId}`, JSON.stringify({
+            designation: profile.designation,
+            subject,
+            phone,
+            hidden: hideCheck.checked,
+            subjectVersion: 2
+        }));
+    }
+
+    subjectInput.addEventListener("input", updateTeacherProfile);
+    phoneInput.addEventListener("input", updateTeacherProfile);
+    hideCheck.addEventListener("change", updateTeacherProfile);
+    updateTeacherProfile();
+});
+</script>
+
+</body>
+</html>
